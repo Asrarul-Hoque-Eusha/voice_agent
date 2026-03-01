@@ -1,0 +1,32 @@
+.status-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.status-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4a4d5e;
+  transition: background 0.3s;
+}
+
+.status-bar[data-state="connected"] .status-indicator { background: #4ade80; }
+.status-bar[data-state="connecting"] .status-indicator { background: #facc15; animation: pulse 1s infinite; }
+.status-bar[data-state="reconnecting"] .status-indicator { background: #fb923c; animation: pulse 1s infinite; }
+.status-bar[data-state="recording"] .status-indicator { background: #f87171; animation: pulse 0.6s infinite; }
+.status-bar[data-state="processing"] .status-indicator { background: #60a5fa; animation: pulse 0.8s infinite; }
+.status-bar[data-state="playing"] .status-indicator { background: #a78bfa; animation: pulse 0.8s infinite; }
+.status-bar[data-state="disconnected"] .status-indicator { background: #6b7280; }
+.status-bar[data-state="error"] .status-indicator { background: #f87171; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}

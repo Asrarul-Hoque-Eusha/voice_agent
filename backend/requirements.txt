@@ -1,0 +1,51 @@
+# Web Framework
+fastapi==0.115.13
+uvicorn[standard]==0.34.3
+websockets==12.0
+python-multipart==0.0.6
+
+# Agent Orchestration
+langgraph==0.4.9
+langgraph-checkpoint==2.1.0
+langchain==0.3.26
+langchain-community==0.3.26
+langchain-core==0.3.66
+
+# Database
+pyodbc==5.2.0
+SQLAlchemy==2.0.41
+sqlparse==0.5.3
+
+# Pydantic / Settings
+pydantic==2.11.7
+pydantic-settings==2.10.1
+pydantic_core==2.33.2
+
+# Config
+python-dotenv==1.1.1
+
+# LLM
+google-generativeai==0.8.3
+groq==1.0.0
+
+# STT
+SpeechRecognition==3.10.4
+
+# TTS / Audio ML
+torch==2.5.1
+torchaudio==2.5.1
+transformers==4.47.0
+huggingface_hub==0.26.2
+soundfile==0.12.1
+accelerate==1.2.1
+
+# Vector Store
+faiss-cpu==1.9.0
+sentence-transformers==3.3.1
+
+# Web Search
+ddgs==9.10.0
+
+# Audio Processing
+numpy==1.26.4
+requests==2.32.3

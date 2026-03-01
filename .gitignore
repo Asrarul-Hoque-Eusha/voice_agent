@@ -1,0 +1,48 @@
+*/__pycache__/*
+agent_env/
+Claude.md
+.claude/
+
+# Virtual environments
+backend/agent_env/
+.venv/
+venv/
+env/
+
+# Environment variables — NEVER commit
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Keep the example files — they are safe to commit
+!backend/.env.example
+!frontend/.env.example
+
+# ML model cache — large binary files
+backend/model_cache/
+
+# FAISS index and document data
+backend/data/
+
+# Logs
+*.log
+backend/logs/
+
+# IDE
+.idea/
+.vscode/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/

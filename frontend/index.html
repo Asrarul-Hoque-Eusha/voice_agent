@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Voice Agent — Customer Support</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --color-bg: #0f1117;
+        --color-surface: #1a1d26;
+        --color-border: #2a2d3a;
+        --color-primary: #6c63ff;
+        --color-primary-hover: #857dff;
+        --color-text: #e2e8f0;
+        --color-text-muted: #8892a4;
+        --color-user-bubble: #2d3450;
+        --color-bot-bubble: #1e2235;
+        --font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      }
+
+      html,
+      body {
+        height: 100%;
+        font-family: var(--font-family);
+        background: var(--color-bg);
+        color: var(--color-text);
+      }
+
+      #app {
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="status-bar-container"></div>
+      <div id="chat-window-container"></div>
+      <div id="controls-row" style="display:flex;align-items:center;gap:1rem;padding:1rem 0;">
+        <div id="mic-recorder-container"></div>
+        <div id="audio-player-container"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
